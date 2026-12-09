@@ -1,0 +1,7 @@
+nhom_ky_nang,buoi,diem_1_den_3,bang_chung (1 câu),viec_cu_the_truoc_Day24
+"Thu thập (theo yêu cầu, theo lỗi model, dataset công khai)",Day 16,2,Hiểu quy trình thu thập cabin data và xử lý consent form,Ôn lại data governance và consent tracking
+Synthetic & domain gap,Day 17–18,2,Nhận biết ảnh hưởng domain gap đến pose estimation trong cabin,Tìm hiểu thêm về domain adaptation cho pose
+Pipeline & active learning,Day 19,2,Hiểu pipeline annotation và active learning cho keypoint detection,Đọc thêm về hard example mining cho pose
+Road elements & SVM,Day 20,2,Phân biệt road elements và ứng dụng SVM,Ôn lại multi-class SVM cho object classification
+Gán nhãn DMS & OMS,Day 21–22,3,Gán nhãn pose 17 keypoint và hiểu convention L/R trong ảnh,Kiểm tra lại L/R labeling convention cho shoulder và hip
+"Cabin: thu, đồng ý, script QC",Day 23,3,Viết TODO-7 kiểm pose và bonus rules nâng cao; soát fork đầy đủ file nộp,Rà soát thêm edge case pose đảo L/R khi người ngồi xoay

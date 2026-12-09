@@ -1,0 +1,7 @@
+nhom_ky_nang,buoi,diem_1_den_3,bang_chung (1 câu),viec_cu_the_truoc_Day24
+"Thu thập (theo yêu cầu, theo lỗi model, dataset công khai)",Day 16,2,Hiểu flow thu thập dữ liệu cabin theo yêu cầu dự án,Ôn lại quy trình thu thập để hỗ trợ team tốt hơn
+Synthetic & domain gap,Day 17–18,2,Nhận biết domain gap giữa synthetic và real data trong cabin,Tìm hiểu thêm augmentation technique giảm gap
+Pipeline & active learning,Day 19,2,Hiểu pipeline DMS và cách active learning cải thiện model,Thực hành chọn mẫu khó cho annotation
+Road elements & SVM,Day 20,2,Nắm cách phân loại road element bằng SVM,Ôn lại kernel SVM và feature engineering
+Gán nhãn DMS & OMS,Day 21–22,3,Gán nhãn DMS event và frame-level label chính xác,Kiểm tra consistency giữa event và frame label
+"Cabin: thu, đồng ý, script QC",Day 23,3,Viết TODO-3 TODO-4 kiểm sự kiện vs frame và EAR; đối chiếu DMS flags,Rà soát lại ngưỡng EAR và edge case sự kiện chồng lấn

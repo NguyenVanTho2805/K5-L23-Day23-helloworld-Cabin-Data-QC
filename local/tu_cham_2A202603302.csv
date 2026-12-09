@@ -1,0 +1,7 @@
+nhom_ky_nang,buoi,diem_1_den_3,bang_chung (1 câu),viec_cu_the_truoc_Day24
+"Thu thập (theo yêu cầu, theo lỗi model, dataset công khai)",Day 16,2,Hiểu quy trình thu thập dữ liệu theo yêu cầu và xử lý lỗi model,Ôn lại data collection pipeline cho OMS
+Synthetic & domain gap,Day 17–18,2,Nhận biết domain gap trong dữ liệu OMS giữa synthetic và thực,Thử augmentation để giảm gap cho seatbelt detection
+Pipeline & active learning,Day 19,2,Hiểu active learning và pipeline xử lý annotation OMS,Đọc thêm về consensus-based sampling
+Road elements & SVM,Day 20,2,Phân biệt road elements và ứng dụng SVM classifier,Thực hành feature extraction cho road element
+Gán nhãn DMS & OMS,Day 21–22,3,Gán nhãn OMS COCO annotation thành thạo gồm seatbelt mask và pose,Kiểm tra lại annotation pose và seatbelt trước nộp
+"Cabin: thu, đồng ý, script QC",Day 23,3,Viết TODO-5 TODO-6 kiểm cấu trúc landmark và mặt nạ seatbelt; kiểm OMS mức cao,Rà soát polygon overlap threshold và L/R convention

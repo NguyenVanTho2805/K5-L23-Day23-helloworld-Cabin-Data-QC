@@ -1,0 +1,7 @@
+nhom_ky_nang,buoi,diem_1_den_3,bang_chung (1 câu),viec_cu_the_truoc_Day24
+"Thu thập (theo yêu cầu, theo lỗi model, dataset công khai)",Day 16,2,Hiểu quy trình thu thập theo yêu cầu khách hàng và lỗi model,Ôn lại pipeline thu thập để áp dụng cho dự án mới
+Synthetic & domain gap,Day 17–18,2,Nắm khái niệm domain gap và cách dùng synthetic data bù thiếu,Thử tạo synthetic data đơn giản cho cabin scenario
+Pipeline & active learning,Day 19,2,Hiểu active learning loop và cách chọn mẫu khó để gán nhãn,Đọc thêm về uncertainty sampling
+Road elements & SVM,Day 20,2,Phân biệt được các road element và dùng SVM phân loại,Thực hành SVM trên tập nhỏ
+Gán nhãn DMS & OMS,Day 21–22,3,Gán nhãn thành thạo DMS frame-level và OMS COCO annotation,Kiểm tra lại bộ nhãn đã gán trước khi nộp
+"Cabin: thu, đồng ý, script QC",Day 23,3,Viết TODO-1 TODO-2 kiểm phiếu đồng ý và chia tập; tổng hợp Ô 4 group report,Hoàn thiện issue_list và review báo cáo nhóm
