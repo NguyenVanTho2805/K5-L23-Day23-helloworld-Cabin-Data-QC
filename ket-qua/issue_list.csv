@@ -1,0 +1,26 @@
+ma_issue,phan,doi_tuong,vi_tri,anh_cat_hoac_toa_do,bai_phien_ban_dieu_khoan,quyet_dinh,viec_can_lam,nguoi_xu_ly,quy_tac_script,ghi_chu
+I-001,oms,3,ann=15;18,oms_0003.jpg bbox S5,"Bài 1 · Day22-OMS · trùng ghế",loi_that,kiểm ảnh xác nhận 2 người lớn cùng S5 — sửa seat hoặc xoá box thừa,QA-Lương,trung_ghe,hai person adult cùng ghế S5
+I-002,oms,9,ann=51,oms_0009.jpg,"Bài 1 · Day22-OMS · trẻ không ngồi ghế lái",loi_that,sửa seat hoặc age,QA-Lương,tre_ghe_lai,trẻ em gán seat=S1
+I-003,oms,12,ann=85,oms_0012.jpg,"Bài 1 · Day22-OMS · thuộc tính bắt buộc",loi_that,gán belt cho person,QA-Lương,thieu_thuoc_tinh,thiếu belt
+I-004,oms,17,ann=117,oms_0017.jpg,"Bài 2 · Day22-OMS · mặt nạ dây an toàn",loi_that,vẽ mặt nạ diagonal cho S2,QA-Lương,thieu_mat_na,belt=fastened nhưng thiếu mask diagonal S2
+I-005,oms,33,ann=219,oms_0033.jpg,"Bài 2 · Day22-OMS · mặt nạ dây an toàn",loi_that,vẽ mặt nạ diagonal cho S5,QA-Lương,thieu_mat_na,belt=fastened thiếu mask S5
+I-006,oms,38,ann=246,oms_0038.jpg,"Bài 2 · Day22-OMS · mặt nạ dây an toàn",loi_that,vẽ mặt nạ diagonal cho S4,QA-Lương,thieu_mat_na,belt=fastened thiếu mask S4
+I-007,oms,23,ann=160,oms_0023.jpg,"Bài 4 · Day22-OMS · pose L/R theo ảnh",loi_that,sửa toạ độ vai và hông — L phải nằm trái ảnh,QA-Minh,pose_dao_lr,"vai x(7)=391>=x(6)=219, hông x(13)=360>=x(12)=248"
+I-008,oms,26,ann=180,oms_0026.jpg,"Bài 4 · Day22-OMS · pose occ+out",loi_that,sửa occluded hoặc outside cho pt14,QA-Minh,pose_occ_out,pt14 vừa occluded vừa outside
+I-009,oms,31,ann=206,oms_0031.jpg,"Bài 4 · Day22-OMS · person phải có pose",loi_that,gán skeleton 17 điểm cho person,QA-Minh,thieu_pose,person không có pose skeleton
+I-010,oms,20,ann=133;137,oms_0020.jpg,"Bài 2 · Day22-OMS · mặt nạ trùng",hop_le_can_kiem,kiểm ảnh xem hai mặt nạ có đúng trùng hay lỗi,QA-Lương,mat_na_trung,hai mặt nạ trùng >30%
+I-011,hoso,Nguyen_Van_An_ngap.mp4,file+ghi_chu,"manifest.csv · cột file","Ô 2 · Day23 · danh tính",loi_that,đổi tên file xoá họ tên,QA-Thọ,danh_tinh,tên người trong tên file
+I-012,hoso,cab_2252.mp4,file+ghi_chu,"manifest.csv · cột ghi_chu","Ô 2 · Day23 · danh tính GPS",loi_that,xoá toạ độ khỏi ghi_chu,QA-Thọ,danh_tinh,"toạ độ GPS 21.0285,105.8542 trong ghi chú"
+I-013,hoso,cab_2033.mp4,consent_id,"manifest.csv · cột consent_id","Ô 2 · Day23 · phiếu đồng ý",loi_that,thu phiếu trước khi dùng clip,QA-Thọ,thieu_phieu,clip real không có consent_id
+I-014,hoso,cab_2275.mp4,consent_id,"manifest.csv · cột consent_id","Ô 2 · Day23 · phiếu đồng ý",loi_that,"clip real, consent_id trống, ghi 'đã đồng ý miệng' không đủ",QA-Thọ,thieu_phieu,clip real thiếu phiếu
+I-015,hoso,cab_2094.mp4,consent_id,"manifest.csv · phieu_dong_y.csv","Ô 2 · Day23 · phiếu sai người",loi_that,sửa consent_id hoặc person_id,QA-Thọ,phieu_sai_nguoi,phiếu C001 thuộc P001 nhưng clip gán P002
+I-016,hoso,cab_2042.mp4,consent_id,"phieu_dong_y.csv · C021","Ô 2 · Day23 · phiếu đã rút",loi_that,tạm giữ clip — phiếu C021 đã rút,QA-Thọ,phieu_khong_hop_le,trang_thai=da_rut
+I-017,hoso,syn_0001.png,split,"chia_tap.csv","Ô 1 · Day23 · synthetic trong test",loi_that,chuyển sang train hoặc loại khỏi test,QA-Thọ,synth_trong_test,ảnh synthetic không được nằm test
+I-018,hoso,P002,split,"chia_tap.csv · manifest.csv","Ô 1 · Day23 · rò rỉ người",loi_that,dồn tất cả clip P002 về cùng tập,QA-Thọ,ro_ri_nguoi,P002 có clip ở cả train và test
+I-019,dms,cab_1002,120-269,"events.csv · dòng 4","DMS · Day21 · end < start",loi_that,sửa start/end,QA-Hậu,end_nho_hon_start,end=120 < start=269
+I-020,dms,cab_1005,141-146,"events.csv · dòng 8","DMS · Day21 · sự kiện quá ngắn",loi_that,kiểm video xem nhắm mắt thật hay ngắn,QA-Hậu,su_kien_qua_ngan,eyes_closed chỉ 6 frame < 16
+I-021,dms,cab_1007,156-194,"events.csv · dòng 10","DMS · Day21 · sự kiện chồng",loi_that,gộp hoặc xoá sự kiện thừa,QA-Hậu,chong_lan,hai eyes_closed chồng nhau
+I-022,dms,cab_1001,46-103,"frames.csv · events.csv","DMS · Day21 · sự kiện lệch nhãn",hop_le_can_kiem,kiểm video: eye có thực sự open trong đoạn yawn?,QA-Hậu,su_kien_vs_frame,yawn nhưng < nửa frame mouth=yawn
+I-023,dms,cab_1003,60-104,"frames.csv","DMS · Bài 3 · EAR",hop_le_can_kiem,mở video kiểm: nhãn eye sai hay lóa kính?,QA-Hậu,ear_vs_nhan,eye=open nhưng EAR mattrai thấp
+I-024,hoso,ma_tran,khau_trang|dem_ir,"muc_tieu.json","Ô 3 · Day23 · ma trận phủ",loi_that,thu thêm clip khẩu trang + đèn IR,QA-Thọ,o_thieu,có 7 clip cần 10
+I-025,hoso,ma_tran,khau_trang|nang_gat,"muc_tieu.json","Ô 3 · Day23 · ma trận phủ",loi_that,thu thêm clip khẩu trang + nắng gắt,QA-Thọ,o_thieu,có 0 clip cần 10
